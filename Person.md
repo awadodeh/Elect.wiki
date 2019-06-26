@@ -4,7 +4,7 @@ Each person will have a history of accomplishments, reviews, academic and social
 
 A person can upvote and down vote an **issue** that is related to a **topic**, **country** or both.
 
-A person can post an issue that is related to its concern. And other persons can either upvote it or down vote it if they are related to that issue.
+A person can post an issue that concerns him/her and other persons can either upvote or down vote it if they are related to that issue.
 
 TODOs:
 
